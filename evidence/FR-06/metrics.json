@@ -1,0 +1,26 @@
+{
+    "model": "Underthesea Word + Char TF-IDF + Logistic Regression",
+    "dataset": "Email Test - Group Split",
+    "total_test_samples": 40,
+    "accuracy": 0.775,
+    "positive_class": "lua_dao",
+    "precision_lua_dao": 1.0,
+    "recall_lua_dao": 0.7,
+    "f1_score_lua_dao": 0.8235294117647058,
+    "support_lua_dao": 30,
+    "support_thuong": 10,
+    "confusion_matrix": [
+        [
+            21,
+            9
+        ],
+        [
+            0,
+            10
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "lua_dao",
+        "thuong"
+    ]
+}

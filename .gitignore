@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Sensitive research data
+data/mau_goc/kiem_thu_du_lieu_nhay_cam.csv
+# Private annotation and internal research data
+gan_nhan/phieu_Hau.csv
+gan_nhan/phieu_Linh.csv
+reports/week01/doi_chieu_voi_nhan_goc_CHI_MO_SAU.csv

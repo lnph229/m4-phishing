@@ -1,0 +1,32 @@
+{
+    "random_state": 42,
+    "test_size": 0.3,
+    "total_samples": 120,
+    "train_samples": 80,
+    "test_samples": 40,
+    "train_groups": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "P01",
+        "P02",
+        "P06"
+    ],
+    "test_groups": [
+        "H01",
+        "P03",
+        "P04",
+        "P05"
+    ],
+    "train_labels": {
+        "thuong": 50,
+        "lua_dao": 30
+    },
+    "test_labels": {
+        "lua_dao": 30,
+        "thuong": 10
+    },
+    "group_leakage": false
+}

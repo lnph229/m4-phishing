@@ -1,0 +1,23 @@
+{
+    "model": "Underthesea Word + Char TF-IDF + Logistic Regression",
+    "random_state": 42,
+    "test_size": 0.3,
+    "run_1": {
+        "accuracy": 0.775,
+        "precision_lua_dao": 1.0,
+        "recall_lua_dao": 0.7,
+        "f1_lua_dao": 0.8235294117647058
+    },
+    "run_2": {
+        "accuracy": 0.775,
+        "precision_lua_dao": 1.0,
+        "recall_lua_dao": 0.7,
+        "f1_lua_dao": 0.8235294117647058
+    },
+    "same_train_ids": true,
+    "same_test_ids": true,
+    "same_groups": true,
+    "same_predictions": true,
+    "same_metrics": true,
+    "result": "PASS"
+}

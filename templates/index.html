@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Phát hiện email lừa đảo</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">MAIL GUARD</div>
+        <p>Hệ thống phát hiện email lừa đảo tiếng Việt</p>
+      </header>
+
+      <main>
+        <section class="intro">
+          <h1>Kiểm tra email</h1>
+          <p>
+            Nhập nội dung email để hệ thống phân tích và phát hiện dấu hiệu lừa
+            đảo.
+          </p>
+        </section>
+
+        <section class="form-box">
+          <label for="title">Tiêu đề email</label>
+          <input type="text" id="title" placeholder="Nhập tiêu đề email..." />
+
+          <label for="content">Nội dung email</label>
+          <textarea
+            id="content"
+            rows="9"
+            placeholder="Dán nội dung email cần kiểm tra..."
+          ></textarea>
+
+          <button id="checkButton" onclick="checkEmail()">
+            Kiểm tra email
+          </button>
+        </section>
+
+        <section id="result" class="result hidden">
+          <h2 id="resultTitle"></h2>
+
+          <p id="resultDescription"></p>
+
+          <div id="confidence"></div>
+
+          <div id="indicatorSection">
+            <h3>Dấu hiệu đáng ngờ</h3>
+            <ul id="indicatorList"></ul>
+          </div>
+        </section>
+
+        <div id="errorMessage" class="error hidden"></div>
+      </main>
+
+      <footer>Hệ thống phát hiện email lừa đảo tiếng Việt</footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>

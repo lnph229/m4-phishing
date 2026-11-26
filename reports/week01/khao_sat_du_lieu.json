@@ -1,0 +1,43 @@
+{
+  "email": {
+    "so_dong": 120,
+    "nhan": {
+      "lua_dao": 60,
+      "thuong": 60
+    },
+    "so_khuon": 12,
+    "so_noi_dung_khac_nhau": 110,
+    "so_ban_trung_du": 10,
+    "truong_rong": {}
+  },
+  "url": {
+    "so_dong": 80,
+    "nhan": {
+      "lua_dao": 40,
+      "thuong": 40
+    },
+    "so_nhom": 7,
+    "so_url_khac_nhau": 80,
+    "so_nhom_chua_tung_nhan": {
+      "lua_dao": 6,
+      "thuong": 1
+    },
+    "bi_chan_tach_hai_phia_du_nhan_do_thieu_nhom": true,
+    "truong_rong": {}
+  },
+  "ca_nhay_cam": {
+    "so_ca": 6,
+    "ky_vong": {
+      "tu_choi": 3,
+      "tu_choi_neu_nhom_bat_luat_OTP": 1,
+      "cho_luu": 2
+    }
+  },
+  "sha256_tep": {
+    "dataset_url.csv": "19f4ea9a0f877927de8e39bea07bc1bc0a4c2d58c2215740bc521d686b9d79a9",
+    "email_mau.csv": "e0affc2f7ae5e913735c34d107e8a520663e1ab3165bdf5e2847dbb54aca9512",
+    "kiem_thu_du_lieu_nhay_cam.csv": "45eea90ac6731638dec33c0c8d28863b8cd51bb67f93ef6e1aa866cbc7bb5feb",
+    "url_mau.csv": "d922c7853c765619a36d267498cb0a14704b9def7a04c8424c16976c662855e3"
+  },
+  "gioi_han": "Chỉ khảo sát dữ liệu gốc; chưa lọc dữ liệu nhạy, tách train/test hoặc huấn luyện."
+}

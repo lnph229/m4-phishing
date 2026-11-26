@@ -1,0 +1,1 @@
+# Ket qua tuan 04\n\nLuu log, anh chup Terminal va bang chung chay chuong trinh cua tuan nay tai day.\n
